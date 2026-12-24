@@ -1,0 +1,23 @@
+[     0.0s] X=10000000000000000000000 P=12 S=2^16 THR=5 T=4
+[    22.3s] bitmap up to 18898223777 built (1.18 GB)
+[    98.6s] COUNT: nonsquarefree k with k*sigma(k)<=X: 27858050349  sumh(mod2^64)=10545112053747424239 sumg=3656812086491067994 dfsnodes=53942528
+[    98.6s] max pass size 2321553167 (9.29 GB), max bucket 36322
+[   204.5s] pass 0: 2321469848 values, 1509 candidate keys (cum 1509)
+[   310.9s] pass 1: 2321527785 values, 1568 candidate keys (cum 3077)
+[   413.0s] pass 2: 2321540085 values, 1548 candidate keys (cum 4625)
+[   516.2s] pass 3: 2321551585 values, 1475 candidate keys (cum 6100)
+[   621.0s] pass 4: 2321534870 values, 1558 candidate keys (cum 7658)
+[   740.2s] pass 5: 2321476150 values, 1588 candidate keys (cum 9246)
+[   852.8s] pass 6: 2321466201 values, 1525 candidate keys (cum 10771)
+[   954.9s] pass 7: 2321504834 values, 1490 candidate keys (cum 12261)
+[  1056.9s] pass 8: 2321553167 values, 1560 candidate keys (cum 13821)
+[  1159.1s] pass 9: 2321395578 values, 1575 candidate keys (cum 15396)
+[  1262.0s] pass 10: 2321553048 values, 1458 candidate keys (cum 16854)
+[  1372.4s] pass 11: 2321477198 values, 1575 candidate keys (cum 18429)
+[  1372.4s] candidates: 18429
+[  1468.8s] resolved 92148 (h,k) pairs
+[  1468.8s] exact groups with >= 5 non-squarefree preimages: 18426
+[  1468.8s]   nonsq-multiplicity 5: 18424
+[  1468.8s]   nonsq-multiplicity 6: 1
+[  1468.8s]   nonsq-multiplicity 7: 1
+[  1468.8s] DONE total=27858050349

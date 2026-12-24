@@ -1,0 +1,16 @@
+nonsq count 27857988 sumh 17163914897356269048 sumg 8094770301293032487
+groups with >= 2 nonsq: 615692
+  nonsq-mult 2: 606690
+  nonsq-mult 3: 8688
+  nonsq-mult 4: 296
+  nonsq-mult 5: 18
+squarefree collisions: 0
+f=1: 76219241 values, least n>1 = 6
+f=2: 2309142 values, least n>1 = 336
+f=3: 64798 values, least n>1 = 333312
+f=4: 644 values, least n>1 = 5418319872
+f=5: 18 values, least n>1 = 1584858562560
+
+real	0m24.726s
+user	0m23.876s
+sys	0m0.784s
